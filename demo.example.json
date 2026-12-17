@@ -1,0 +1,7 @@
+{
+  "blue_version": "1.0.0",
+  "green_version": "1.1.0",
+  "green_ready": true,
+  "green_post_cutover_ready": false,
+  "green_serves": true
+}
